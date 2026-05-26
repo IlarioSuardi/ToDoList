@@ -1,0 +1,16 @@
+cd backend
+npm run dev
+
+https://jubilant-telegram-7vpgx5g449673rvp5-3000.app.github.dev/api/todos
+
+VISUALIZZA: curl https://jubilant-telegram-7vpgx5g449673rvp5-3000.app.github.dev/api/todos
+
+AGGIUNTA: curl -X POST https://jubilant-telegram-7vpgx5g449673rvp5-3000.app.github.dev/api/todos \
+-H "Content-Type: application/json" \
+-d '{"title":"prima cosa da fare"}'
+
+MODIFICA: curl -X PUT https://jubilant-telegram-7vpgx5g449673rvp5-3000.app.github.dev/api/todos \
+-H "Content-Type: application/json" \
+-d '{"title":"todo modificato"}'
+
+ELIMINA: curl -X DELETE https://jubilant-telegram-7vpgx5g449673rvp5-3000.app.github.dev/api/todos
